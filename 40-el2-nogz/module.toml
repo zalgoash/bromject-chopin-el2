@@ -1,0 +1,9 @@
+id = "40-el2-nogz"
+name = "MT6891/chopin MIUI 14 EL2/KVM Enable (NoGZ)"
+enabled = true
+
+[[preloader]]
+pattern = "00230ef022fab0f5007f02461ad0564857497844574c"
+delta = 12
+expect = "1ad0"
+write = "00bf"
